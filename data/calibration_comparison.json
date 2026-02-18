@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "time_steps": 100,
+  "original": {
+    "Baseline (No Optimization)": 50.861,
+    "TOC + PDCA": 54.2344,
+    "AI-SciOps (Autonomous Optimization)": 69.4805
+  },
+  "literature_calibrated": {
+    "Baseline (No Optimization)": 50.861,
+    "TOC + PDCA": 54.2344,
+    "AI-SciOps (Autonomous Optimization)": 63.558
+  },
+  "integrated_calibrated": {
+    "Baseline (No Optimization)": 53.6354,
+    "TOC + PDCA": 59.8027,
+    "AI-SciOps (Autonomous Optimization)": 70.9072
+  },
+  "literature_params": {
+    "Survey": 0.784,
+    "Hypothesis": 0.667,
+    "Experiment": 0.29,
+    "Analysis": 0.408,
+    "Writing": 0.634,
+    "Review": 0.4
+  },
+  "api_overrides": {
+    "review_base_throughput": 0.909,
+    "review_uncertainty": 0.53,
+    "review_failure_rate": 0.1
+  }
+}

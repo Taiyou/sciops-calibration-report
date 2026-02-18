@@ -1,0 +1,27 @@
+{
+  "n_seeds": 100,
+  "original": {
+    "mean_outputs": {
+      "Baseline (No Optimization)": 51.06,
+      "TOC + PDCA": 56.47,
+      "AI-SciOps (Autonomous Optimization)": 67.21
+    },
+    "mean_ai_improvement": 31.64,
+    "ai_improvement_ci": [
+      17.8646270111666,
+      52.69166380536141
+    ]
+  },
+  "calibrated": {
+    "mean_outputs": {
+      "Baseline (No Optimization)": 51.06,
+      "TOC + PDCA": 56.47,
+      "AI-SciOps (Autonomous Optimization)": 62.14
+    },
+    "mean_ai_improvement": 21.74,
+    "ai_improvement_ci": [
+      2.6686322825392637,
+      49.1921900822357
+    ]
+  }
+}
